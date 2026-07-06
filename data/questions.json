@@ -1,0 +1,32 @@
+[
+    {
+        "question_id": 1,
+        "question": "What is python?",
+        "option_a": "animal",
+        "option_b": "snack",
+        "option_c": "Editor",
+        "option_d": "Programming language",
+         "correct_answer": "Programming language",
+        "marks": 1
+    },
+    {
+        "question_id": 2,
+        "question": "What is java ?",
+        "option_a": "P L",
+        "option_b": "Coffe",
+        "option_c": "Browser",
+        "option_d": "Editor",
+        "correct_answer": "P L",
+        "marks": 1
+    },
+    {
+        "question_id": 3,
+        "question": "what is codig",
+        "option_a": "set of instruction",
+        "option_b": "python",
+        "option_c": "write code",
+        "option_d": "writting  insttruction",
+        "correct_answer": "set of instruction",
+        "marks": 1
+    }
+]

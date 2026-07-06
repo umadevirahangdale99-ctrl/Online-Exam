@@ -1,0 +1,26 @@
+[
+    {
+        "test_id": 102,
+        "title": "Python Basics",
+        "duration": 10,
+        "questions": [
+            1
+        ]
+    },
+    {
+        "test_id": 101,
+        "title": "Python Basics",
+        "duration": 10,
+        "questions": [
+            1
+        ]
+    },
+    {
+        "test_id": 103,
+        "title": "python",
+        "duration": 30,
+        "questions": [
+            1
+        ]
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "student_id": 2,
+        "name": "Uma",
+        "email": "umadevirahangdale99@gmail.com",
+        "password": "161123",
+        "role": "admin"
+    },
+    {
+        "student_id": 1,
+        "name": "nidhi",
+        "email": "nidhidamahe34@gmail.com",
+        "password": "123456",
+        "role": "student"
+    },
+    {
+        "student_id": 2,
+        "name": "nidhi",
+        "email": "nidhidamahe30@gmail.com",
+        "password": "123456",
+        "role": "student"
+    },
+    {
+        "student_id": 2,
+        "name": "nidhi",
+        "email": "nidhidamahe@30gmail.com",
+        "password": "123456",
+        "role": "student"
+    }
+]
